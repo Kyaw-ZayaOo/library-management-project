@@ -154,7 +154,7 @@ class Member:
                 else:
                     print('Invalid option. Please choose between 1 and 5.')
         else:
-            print('Your title or ID is invalid!')
+            print('Your title or ID is invalid!Please check your ID or title.')
 
 def main():
     # Global database storage instance that persists as long as program runs
